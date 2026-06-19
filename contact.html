@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact Us — CyberSafe Kadapa</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+  :root{
+    --csk-danger:#DC2626; --csk-success:#16A34A; --csk-warning:#D97706; --csk-info:#2563EB;
+    --csk-navy:#1F2B6C; --csk-saffron:#FF9933; --csk-cream:#FFF8EE; --csk-ink:#1A1A1A;
+  }
+  .csk-contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin:1.5rem 0 2rem;}
+  @media (max-width:900px){.csk-contact-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.csk-contact-grid{grid-template-columns:1fr;}}
+  .csk-contact-card{background:#fff;border:1px solid #eee;border-radius:14px;padding:1.3rem;box-shadow:0 4px 14px rgba(0,0,0,0.05);text-align:center;}
+  .csk-contact-icon{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:#fff;margin:0 auto 0.6rem;}
+  .csk-contact-card h4{margin:0 0 0.3rem;font-family:'Poppins',sans-serif;font-size:0.95rem;}
+  .csk-contact-card p, .csk-contact-card a{font-size:0.85rem;color:#555;margin:0;text-decoration:none;}
+  .csk-contact-card a{color:var(--csk-info);}
+
+  .csk-form-group{margin-bottom:1.3rem;}
+  .csk-form-group label{display:block;font-weight:600;font-size:0.88rem;margin-bottom:0.4rem;color:var(--csk-ink);}
+  .csk-input{width:100%;padding:0.7rem 0.9rem;border-radius:10px;border:1.5px solid #d8d8d8;font-family:'Inter',sans-serif;font-size:0.92rem;transition:border-color .2s;box-sizing:border-box;}
+  .csk-input:focus{outline:none;border-color:var(--csk-info);}
+  .csk-input.csk-error{border-color:var(--csk-danger);}
+  .csk-error-msg{color:var(--csk-danger);font-size:0.78rem;margin-top:0.3rem;display:none;}
+  .csk-error-msg.show{display:block;}
+  .csk-char-count{font-size:0.74rem;color:#888;text-align:right;margin-top:0.25rem;}
+  .csk-btn-primary{background:var(--csk-navy);color:#fff;border:none;padding:0.8rem 1.9rem;border-radius:10px;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif;font-size:0.95rem;transition:background .2s, transform .15s;}
+  .csk-btn-primary:hover{background:#16205a;transform:translateY(-2px);}
+  .csk-success-box{background:#ecfdf5;border:1px solid var(--csk-success);color:#065f46;padding:0.9rem 1rem;border-radius:10px;margin-top:1rem;display:none;font-size:0.88rem;}
+  .csk-success-box.show{display:block;}
+
+  .csk-map-wrap{border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.1);margin-top:0.5rem;border:1px solid #eee;}
+  .csk-map-wrap iframe{width:100%;height:280px;border:0;display:block;}
+
+  .csk-faq-item{border:1px solid #eee;border-radius:12px;margin-bottom:0.8rem;overflow:hidden;background:#fff;}
+  .csk-faq-q{padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-family:'Poppins',sans-serif;font-size:0.92rem;}
+  .csk-faq-q .csk-arrow{transition:transform .25s;}
+  .csk-faq-item.open .csk-arrow{transform:rotate(180deg);}
+  .csk-faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease, padding .3s ease;font-size:0.88rem;color:#555;line-height:1.5;}
+  .csk-faq-item.open .csk-faq-a{padding:0 1.2rem 1.1rem;max-height:240px;}
+
+  .csk-fade-up{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .csk-fade-up.in{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){.csk-fade-up{transition:none;opacity:1;transform:none;}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="top-strip">
+<span data-en="🇮🇳 Community Service Project · KSRM College of Engineering, Kadapa" data-te="🇮🇳 కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్ · KSRM కళాశాల, కడప">🇮🇳 Community Service Project · KSRM College of Engineering, Kadapa</span>
+</div>
+
+<header class="navbar">
+<a href="index.html" class="nav-brand">
+<span class="brand-icon">🛡️</span>
+<span class="brand-text">
+<strong data-en="CyberSafe Kadapa" data-te="సైబర్‌సేఫ్ కడప">CyberSafe Kadapa</strong>
+<small data-en="Digital Safety Awareness Portal" data-te="డిజిటల్ భద్రత అవగాహన పోర్టల్">Digital Safety Awareness Portal</small>
+</span>
+</a>
+<nav class="nav-links" id="navLinks">
+<a href="index.html" data-en="Home" data-te="హోమ్">Home</a>
+<a href="awareness.html" data-en="Common Scams" data-te="సాధారణ మోసాలు">Common Scams</a>
+<a href="articles.html" data-en="Articles" data-te="ఆర్టికల్స్">Articles</a>
+<a href="about.html" data-en="About Us" data-te="మా గురించి">About Us</a>
+<a href="contact.html" class="active" data-en="Contact" data-te="సంప్రదించండి">Contact</a>
+</nav>
+<div class="nav-actions">
+<button class="lang-btn" id="langBtn" onclick="toggleLanguage()">🌐 తెలుగు</button>
+<button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+<span></span><span></span><span></span>
+</button>
+</div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+<span class="eyebrow" data-en="GET IN TOUCH" data-te="సంప్రదించండి">GET IN TOUCH</span>
+<h1 data-en="Contact Us" data-te="మమ్మల్ని సంప్రదించండి">Contact Us</h1>
+<p data-en="Have a question, suggestion, or want to report something on the site? We'd love to hear from you." data-te="ఏదైనా ప్రశ్న, సూచన ఉందా లేదా సైట్‌లో ఏదైనా నివేదించాలనుకుంటున్నారా? మాకు తెలియజేయండి.">Have a question, suggestion, or want to report something on the site? We'd love to hear from you.</p>
+
+<div class="csk-contact-grid">
+<div class="csk-contact-card csk-fade-up">
+<div class="csk-contact-icon" style="background:var(--csk-info)">📧</div>
+<h4 data-en="Email" data-te="ఇమెయిల్">Email</h4>
+<a href="mailto:cybersafekadapa@gmail.com">cybersafekadapa@gmail.com</a>
+</div>
+<div class="csk-contact-card csk-fade-up">
+<div class="csk-contact-icon" style="background:var(--csk-success)">📞</div>
+<h4 data-en="Cyber Crime Helpline" data-te="సైబర్ క్రైమ్ హెల్ప్‌లైన్">Cyber Crime Helpline</h4>
+<a href="tel:1930">1930 (24×7, Free)</a>
+</div>
+<div class="csk-contact-card csk-fade-up">
+<div class="csk-contact-icon" style="background:var(--csk-warning)">🏫</div>
+<h4 data-en="College" data-te="కళాశాల">College</h4>
+<p>KSRM College of Engineering</p>
+</div>
+<div class="csk-contact-card csk-fade-up">
+<div class="csk-contact-icon" style="background:var(--csk-danger)">📍</div>
+<h4 data-en="Location" data-te="లొకేషన్">Location</h4>
+<p data-en="Kadapa, Andhra Pradesh" data-te="కడప, ఆంధ్రప్రదేశ్">Kadapa, Andhra Pradesh</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="two-col">
+
+<div class="tip-list csk-fade-up">
+<p class="list-label" data-en="✏️ Send Us a Message" data-te="✏️ మాకు మెసేజ్ పంపండి">✏️ Send Us a Message</p>
+<form id="contactForm" novalidate>
+
+<div class="csk-form-group">
+<label for="cf-name" data-en="Your Name" data-te="మీ పేరు">Your Name</label>
+<input type="text" id="cf-name" class="csk-input" name="name" placeholder="e.g. Ramesh Kumar"/>
+<div class="csk-error-msg" id="err-name" data-en="Please enter your name (at least 2 letters)." data-te="దయచేసి మీ పేరు నమోదు చేయండి (కనీసం 2 అక్షరాలు).">Please enter your name (at least 2 letters).</div>
+</div>
+
+<div class="csk-form-group">
+<label for="cf-email" data-en="Your Email" data-te="మీ ఇమెయిల్">Your Email</label>
+<input type="email" id="cf-email" class="csk-input" name="email" placeholder="you@example.com"/>
+<div class="csk-error-msg" id="err-email" data-en="Please enter a valid email address." data-te="దయచేసి సరైన ఇమెయిల్ చిరునామా నమోదు చేయండి.">Please enter a valid email address.</div>
+</div>
+
+<div class="csk-form-group">
+<label for="cf-message" data-en="Message" data-te="మెసేజ్">Message</label>
+<textarea id="cf-message" class="csk-input" name="message" rows="4" maxlength="500" placeholder="Type your message here..."></textarea>
+<div class="csk-char-count"><span id="cf-charcount">0</span>/500</div>
+<div class="csk-error-msg" id="err-message" data-en="Please write at least 10 characters." data-te="దయచేసి కనీసం 10 అక్షరాలు రాయండి.">Please write at least 10 characters.</div>
+</div>
+
+<button type="submit" class="csk-btn-primary" data-en="Send Message" data-te="మెసేజ్ పంపండి">Send Message</button>
+<div class="csk-success-box" id="cf-success" data-en="✅ Thank you! Your message has been noted. (This is a demo form — for urgent fraud reports, please call 1930.)" data-te="✅ ధన్యవాదాలు! మీ మెసేజ్ నమోదు చేయబడింది. (ఇది డెమో ఫారం — అత్యవసర మోసం నివేదికల కోసం, దయచేసి 1930 కి కాల్ చేయండి.)">✅ Thank you! Your message has been noted. (This is a demo form — for urgent fraud reports, please call 1930.)</div>
+</form>
+</div>
+
+<div class="tip-list csk-fade-up">
+<p class="list-label" data-en="📍 Find Us" data-te="📍 మాకు దగ్గరగా">📍 Find Us</p>
+<p data-en="KSRM College of Engineering, Kadapa, Andhra Pradesh, India" data-te="KSRM కళాశాల, కడప, ఆంధ్రప్రదేశ్, భారతదేశం">KSRM College of Engineering, Kadapa, Andhra Pradesh, India</p>
+<div class="csk-map-wrap">
+<iframe src="https://maps.google.com/maps?q=KSRM%20College%20of%20Engineering%20Kadapa&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to KSRM College of Engineering, Kadapa"></iframe>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<span class="eyebrow" data-en="QUESTIONS" data-te="ప్రశ్నలు">QUESTIONS</span>
+<h2 data-en="Frequently Asked Questions" data-te="తరచుగా అడిగే ప్రశ్నలు">Frequently Asked Questions</h2>
+
+<div style="max-width:700px;margin-top:1rem">
+<div class="csk-faq-item csk-fade-up">
+<div class="csk-faq-q" onclick="cskToggleFaq(this)"><span data-en="I was just scammed. Should I message you or call 1930?" data-te="నేను ఇప్పుడే మోసపోయాను. మిమ్మల్ని మెసేజ్ చేయాలా లేక 1930కి కాల్ చేయాలా?">I was just scammed. Should I message you or call 1930?</span><span class="csk-arrow">⌄</span></div>
+<div class="csk-faq-a" data-en="Call 1930 immediately — it's the official 24×7 helpline and acting fast gives the best chance of freezing a fraudulent transfer. This contact form is only for general questions and suggestions about the website." data-te="వెంటనే 1930 కి కాల్ చేయండి — ఇది అధికారిక 24×7 హెల్ప్‌లైన్, త్వరగా చర్య తీసుకోవడం వల్ల మోసపూరిత బదిలీని స్తంభింపజేయడానికి అవకాశం ఉంటుంది.">Call 1930 immediately — it's the official 24×7 helpline and acting fast gives the best chance of freezing a fraudulent transfer. This contact form is only for general questions and suggestions about the website.</div>
+</div>
+<div class="csk-faq-item csk-fade-up">
+<div class="csk-faq-q" onclick="cskToggleFaq(this)"><span data-en="Is my message kept private?" data-te="నా మెసేజ్ ప్రైవేట్‌గా ఉంటుందా?">Is my message kept private?</span><span class="csk-arrow">⌄</span></div>
+<div class="csk-faq-a" data-en="Yes. Messages sent through this form are only read by our student project team and are not shared publicly." data-te="అవును. ఈ ఫారం ద్వారా పంపిన మెసేజ్‌లు మా విద్యార్థి ప్రాజెక్ట్ టీమ్ మాత్రమే చదువుతుంది, బహిరంగంగా షేర్ చేయబడవు.">Yes. Messages sent through this form are only read by our student project team and are not shared publicly.</div>
+</div>
+<div class="csk-faq-item csk-fade-up">
+<div class="csk-faq-q" onclick="cskToggleFaq(this)"><span data-en="Can I suggest a topic for an awareness article?" data-te="అవగాహన ఆర్టికల్ కోసం ఒక టాపిక్ సూచించవచ్చా?">Can I suggest a topic for an awareness article?</span><span class="csk-arrow">⌄</span></div>
+<div class="csk-faq-a" data-en="Absolutely — send us a message describing the scam or topic, and our research team will look into covering it on the Articles page." data-te="తప్పకుండా — మోసం లేదా టాపిక్‌ను వివరించే మెసేజ్ పంపండి, మా పరిశోధన బృందం దానిని ఆర్టికల్స్ పేజీలో చేర్చడానికి పరిశీలిస్తుంది.">Absolutely — send us a message describing the scam or topic, and our research team will look into covering it on the Articles page.</div>
+</div>
+<div class="csk-faq-item csk-fade-up">
+<div class="csk-faq-q" onclick="cskToggleFaq(this)"><span data-en="Is this an official government website?" data-te="ఇది అధికారిక ప్రభుత్వ వెబ్‌సైటా?">Is this an official government website?</span><span class="csk-arrow">⌄</span></div>
+<div class="csk-faq-a" data-en="No. CyberSafe Kadapa is an independent student Community Service Project from KSRM College of Engineering. For official reporting, always use 1930 or cybercrime.gov.in." data-te="లేదు. సైబర్‌సేఫ్ కడప KSRM కళాశాల నుండి ఒక స్వతంత్ర విద్యార్థి కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్. అధికారిక నివేదన కోసం, ఎల్లప్పుడూ 1930 లేదా cybercrime.gov.in ఉపయోగించండి.">No. CyberSafe Kadapa is an independent student Community Service Project from KSRM College of Engineering. For official reporting, always use 1930 or cybercrime.gov.in.</div>
+</div>
+</div>
+</section>
+
+<div class="helpline-banner">
+<p data-en="🆘 Already a victim? Call <strong>1930</strong> right now or report at <a href='https://cybercrime.gov.in' target='_blank'>cybercrime.gov.in</a> — free, 24×7." data-te="🆘 ఇప్పటికే బాధితులయ్యారా? ఇప్పుడే <strong>1930</strong> కి కాల్ చేయండి లేదా <a href='https://cybercrime.gov.in' target='_blank'>cybercrime.gov.in</a> లో నివేదించండి — ఉచితం, 24×7.">
+🆘 Already a victim? Call <strong>1930</strong> right now or report at <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a> — free, 24×7.
+</p>
+</div>
+
+</main>
+
+<footer class="site-footer">
+<div class="footer-grid">
+<div class="footer-about">
+<div class="footer-brand"><span>🛡️</span> CyberSafe Kadapa</div>
+<p data-en="A Digital Safety Awareness Portal developed as a Community Service Project to help rural parents and students of Kadapa District recognize and avoid online fraud." data-te="కడప జిల్లా గ్రామీణ తల్లిదండ్రులు మరియు విద్యార్థులు ఆన్‌లైన్ మోసాన్ని గుర్తించి నివారించడంలో సహాయపడటానికి అభివృద్ధి చేయబడిన పోర్టల్.">A Digital Safety Awareness Portal developed as a Community Service Project to help rural parents and students of Kadapa District recognize and avoid online fraud.</p>
+</div>
+<div class="footer-col">
+<h4 data-en="Project" data-te="ప్రాజెక్ట్">Project</h4>
+<p>KSRM College of Engineering</p>
+<p data-en="Community Service Project" data-te="కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్">Community Service Project</p>
+<p data-en="Kadapa District, Andhra Pradesh" data-te="కడప జిల్లా, ఆంధ్రప్రదేశ్">Kadapa District, Andhra Pradesh</p>
+</div>
+<div class="footer-col">
+<h4 data-en="Quick Links" data-te="త్వరిత లింకులు">Quick Links</h4>
+<a href="index.html" data-en="Home" data-te="హోమ్">Home</a>
+<a href="awareness.html" data-en="Common Scams" data-te="సాధారణ మోసాలు">Common Scams</a>
+<a href="articles.html" data-en="Articles" data-te="ఆర్టికల్స్">Articles</a>
+<a href="about.html" data-en="About Us" data-te="మా గురించి">About Us</a>
+</div>
+<div class="footer-col">
+<h4 data-en="Emergency Helpline" data-te="అత్యవసర హెల్ప్‌లైన్">Emergency Helpline</h4>
+<p><strong>📞 1930</strong></p>
+<p data-en="National Cyber Crime Helpline" data-te="జాతీయ సైబర్ క్రైమ్ హెల్ప్‌లైన్">National Cyber Crime Helpline</p>
+<a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p data-en="© 2024 CyberSafe Kadapa · Community Service Project · KSRM College of Engineering" data-te="© 2024 సైబర్‌సేఫ్ కడప · కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్ · KSRM కళాశాల">© 2024 CyberSafe Kadapa · Community Service Project · KSRM College of Engineering</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Scroll-reveal
+  (function(){
+    var items = document.querySelectorAll('.csk-fade-up');
+    if('IntersectionObserver' in window){
+      var obs = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); }
+        });
+      }, {threshold:0.15});
+      items.forEach(function(i){ obs.observe(i); });
+    } else {
+      items.forEach(function(i){ i.classList.add('in'); });
+    }
+  })();
+
+  // FAQ accordion
+  function cskToggleFaq(headerEl){
+    var item = headerEl.parentElement;
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.csk-faq-item.open').forEach(function(i){ i.classList.remove('open'); });
+    if(!wasOpen){ item.classList.add('open'); }
+  }
+
+  // Character counter
+  var msgEl = document.getElementById('cf-message');
+  var countEl = document.getElementById('cf-charcount');
+  if(msgEl){
+    msgEl.addEventListener('input', function(){
+      countEl.textContent = msgEl.value.length;
+    });
+  }
+
+  // Form validation
+  var form = document.getElementById('contactForm');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('cf-name');
+      var email = document.getElementById('cf-email');
+      var message = document.getElementById('cf-message');
+      var valid = true;
+
+      function setError(input, errId, isBad){
+        var errEl = document.getElementById(errId);
+        if(isBad){ input.classList.add('csk-error'); errEl.classList.add('show'); valid = false; }
+        else { input.classList.remove('csk-error'); errEl.classList.remove('show'); }
+      }
+
+      setError(name, 'err-name', name.value.trim().length < 2);
+      var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+      setError(email, 'err-email', !emailOk);
+      setError(message, 'err-message', message.value.trim().length < 10);
+
+      if(valid){
+        document.getElementById('cf-success').classList.add('show');
+        form.reset();
+        countEl.textContent = '0';
+      } else {
+        document.getElementById('cf-success').classList.remove('show');
+      }
+    });
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About Us — CyberSafe Kadapa</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+  :root{
+    --csk-danger:#DC2626; --csk-success:#16A34A; --csk-warning:#D97706; --csk-info:#2563EB;
+    --csk-navy:#1F2B6C; --csk-saffron:#FF9933; --csk-cream:#FFF8EE; --csk-ink:#1A1A1A;
+  }
+  .csk-stats-strip{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;margin:2rem 0 0.5rem;}
+  .csk-stat-card{background:#fff;border:1px solid #eee;border-radius:16px;padding:1.4rem 1.8rem;text-align:center;min-width:150px;box-shadow:0 4px 14px rgba(0,0,0,0.05);}
+  .csk-stat-num{font-family:'Poppins',sans-serif;font-weight:800;font-size:2rem;color:var(--csk-navy);}
+  .csk-stat-label{font-size:0.82rem;color:#555;margin-top:0.25rem;}
+
+  .csk-poster-section{padding:1rem 0 2.5rem;}
+  .csk-poster-wall{display:flex;flex-wrap:wrap;gap:2.2rem;justify-content:center;padding:1.5rem 0;}
+  .csk-poster{position:relative;width:215px;}
+  .csk-poster:nth-child(odd) .csk-poster-card{transform:rotate(-2.5deg);}
+  .csk-poster:nth-child(even) .csk-poster-card{transform:rotate(2deg);}
+  .csk-poster-card{background:var(--csk-cream);border-radius:12px;box-shadow:0 10px 22px rgba(0,0,0,0.13);padding:1.5rem 1rem 1.6rem;text-align:center;transition:transform .25s ease, box-shadow .25s ease;cursor:default;}
+  .csk-poster-card:hover{transform:rotate(0deg) translateY(-6px) !important;box-shadow:0 16px 30px rgba(0,0,0,0.18);}
+  .csk-tape{position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-4deg);width:54px;height:20px;background:var(--csk-saffron);opacity:0.9;border-radius:2px;z-index:2;}
+  .csk-poster-icon{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin:0.4rem auto 0.9rem;color:#fff;}
+  .csk-poster-headline{font-family:'Poppins',sans-serif;font-weight:700;font-size:0.98rem;color:var(--csk-ink);margin-bottom:0.4rem;line-height:1.3;}
+  .csk-poster-te{font-size:0.78rem;color:#666;line-height:1.4;}
+
+  .csk-timeline{max-width:760px;margin:1.5rem auto 0;}
+  .csk-tl-item{display:flex;gap:1.2rem;margin-bottom:1.8rem;}
+  .csk-tl-num{flex:0 0 44px;height:44px;border-radius:50%;background:var(--csk-navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:1rem;}
+  .csk-tl-content h4{margin:0 0 0.3rem;font-family:'Poppins',sans-serif;}
+  .csk-tl-content p{margin:0;color:#555;font-size:0.92rem;line-height:1.5;}
+
+  .csk-fade-up{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .csk-fade-up.in{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    .csk-fade-up{transition:none;opacity:1;transform:none;}
+    .csk-poster-card{transition:none;}
+  }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="top-strip">
+<span data-en="🇮🇳 Community Service Project · KSRM College of Engineering, Kadapa" data-te="🇮🇳 కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్ · KSRM కళాశాల, కడప">🇮🇳 Community Service Project · KSRM College of Engineering, Kadapa</span>
+</div>
+
+<header class="navbar">
+<a href="index.html" class="nav-brand">
+<span class="brand-icon">🛡️</span>
+<span class="brand-text">
+<strong data-en="CyberSafe Kadapa" data-te="సైబర్‌సేఫ్ కడప">CyberSafe Kadapa</strong>
+<small data-en="Digital Safety Awareness Portal" data-te="డిజిటల్ భద్రత అవగాహన పోర్టల్">Digital Safety Awareness Portal</small>
+</span>
+</a>
+<nav class="nav-links" id="navLinks">
+<a href="index.html" data-en="Home" data-te="హోమ్">Home</a>
+<a href="awareness.html" data-en="Common Scams" data-te="సాధారణ మోసాలు">Common Scams</a>
+<a href="articles.html" data-en="Articles" data-te="ఆర్టికల్స్">Articles</a>
+<a href="about.html" class="active" data-en="About Us" data-te="మా గురించి">About Us</a>
+<a href="contact.html" data-en="Contact" data-te="సంప్రదించండి">Contact</a>
+</nav>
+<div class="nav-actions">
+<button class="lang-btn" id="langBtn" onclick="toggleLanguage()">🌐 తెలుగు</button>
+<button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+<span></span><span></span><span></span>
+</button>
+</div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+<span class="eyebrow" data-en="OUR MISSION" data-te="మా లక్ష్యం">OUR MISSION</span>
+<h1 data-en="About CyberSafe Kadapa" data-te="సైబర్‌సేఫ్ కడప గురించి">About CyberSafe Kadapa</h1>
+<p data-en="A student-led Community Service Project working to make rural families in Kadapa District safer online." data-te="కడప జిల్లాలోని గ్రామీణ కుటుంబాలను ఆన్‌లైన్‌లో సురక్షితంగా ఉండేలా చేయడానికి విద్యార్థులు నడిపే కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్.">A student-led Community Service Project working to make rural families in Kadapa District safer online.</p>
+
+<div class="csk-stats-strip">
+<div class="csk-stat-card csk-fade-up"><div class="csk-stat-num" data-target="6">0</div><div class="csk-stat-label" data-en="Common Scam Types Explained" data-te="వివరించిన సాధారణ మోసాలు">Common Scam Types Explained</div></div>
+<div class="csk-stat-card csk-fade-up"><div class="csk-stat-num" data-target="2">0</div><div class="csk-stat-label" data-en="Languages Supported" data-te="మద్దతు భాషలు">Languages Supported</div></div>
+<div class="csk-stat-card csk-fade-up"><div class="csk-stat-num" data-target="24">0</div><div class="csk-stat-label" data-en="x7 Helpline Access (1930)" data-te="x7 హెల్ప్‌లైన్ (1930)">x7 Helpline Access (1930)</div></div>
+<div class="csk-stat-card csk-fade-up"><div class="csk-stat-num" data-target="100">0</div><div class="csk-stat-label" data-en="% Free for Every Family" data-te="% అన్ని కుటుంబాలకు ఉచితం">% Free for Every Family</div></div>
+</div>
+</section>
+
+<section class="section">
+<div class="two-col">
+<div class="tip-list csk-fade-up">
+<p class="list-label" data-en="🎯 Why We Started" data-te="🎯 మేము ఎందుకు ప్రారంభించాము">🎯 Why We Started</p>
+<p data-en="As smartphones reach more rural households across Andhra Pradesh, first-time internet users — especially parents and elderly family members — are being specifically targeted by scammers. Most victims never learn the warning signs until after they've lost money. We built this portal to close that gap with simple, bilingual, easy-to-understand safety information." data-te="ఆంధ్రప్రదేశ్ అంతటా మరిన్ని గ్రామీణ కుటుంబాలకు స్మార్ట్‌ఫోన్‌లు చేరుతున్న కొద్దీ, మొదటిసారి ఇంటర్నెట్ ఉపయోగించే వారు — ముఖ్యంగా తల్లిదండ్రులు మరియు వృద్ధులు — స్కామర్ల లక్ష్యంగా మారుతున్నారు. చాలా మంది బాధితులు డబ్బు పోగొట్టుకున్న తర్వాతే హెచ్చరిక సంకేతాలు తెలుసుకుంటారు. ఈ అంతరాన్ని పూడ్చడానికి మేము సరళమైన, ద్విభాషా భద్రతా సమాచారంతో ఈ పోర్టల్‌ను రూపొందించాము.">As smartphones reach more rural households across Andhra Pradesh, first-time internet users — especially parents and elderly family members — are being specifically targeted by scammers. Most victims never learn the warning signs until after they've lost money. We built this portal to close that gap with simple, bilingual, easy-to-understand safety information.</p>
+</div>
+<div class="warn-list csk-fade-up">
+<p class="list-label" data-en="🛡️ What We Do" data-te="🛡️ మేము ఏమి చేస్తాము">🛡️ What We Do</p>
+<ul>
+<li data-en="Explain common scams with real examples" data-te="నిజమైన ఉదాహరణలతో సాధారణ మోసాలను వివరిస్తాం">Explain common scams with real examples</li>
+<li data-en="Provide a hands-on Scam Simulator to practice safe decisions" data-te="సురక్షితమైన నిర్ణయాలను ప్రాక్టీస్ చేయడానికి స్కామ్ సిమ్యులేటర్‌ను అందిస్తాం">Provide a hands-on Scam Simulator to practice safe decisions</li>
+<li data-en="Publish easy-to-read awareness articles" data-te="చదవడానికి సులభమైన అవగాహన ఆర్టికల్స్ ప్రచురిస్తాం">Publish easy-to-read awareness articles</li>
+<li data-en="Connect victims to official helplines instantly" data-te="బాధితులను అధికారిక హెల్ప్‌లైన్‌లకు వెంటనే అనుసంధానిస్తాం">Connect victims to official helplines instantly</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="section csk-poster-section">
+<span class="eyebrow" data-en="DESIGNED FOR THIS PROJECT" data-te="ఈ ప్రాజెక్ట్ కోసం రూపొందించబడింది">DESIGNED FOR THIS PROJECT</span>
+<h2 data-en="Our Awareness Posters" data-te="మా అవగాహన పోస్టర్లు">Our Awareness Posters</h2>
+<p style="color:#555;max-width:620px" data-en="Four key safety messages, designed to be understood at a glance — the same ideas we hope spread from one household to the next." data-te="నాలుగు ముఖ్యమైన భద్రతా సందేశాలు, ఒక్క చూపులో అర్థమయ్యేలా రూపొందించబడ్డాయి.">Four key safety messages, designed to be understood at a glance — the same ideas we hope spread from one household to the next.</p>
+
+<div class="csk-poster-wall">
+<div class="csk-poster csk-fade-up">
+<div class="csk-poster-card">
+<div class="csk-tape"></div>
+<div class="csk-poster-icon" style="background:var(--csk-danger)">🔒</div>
+<div class="csk-poster-headline" data-en="Never Say Your OTP" data-te="OTP ఎప్పుడూ చెప్పకండి">Never Say Your OTP</div>
+<div class="csk-poster-te" data-en="Banks never call asking for it." data-te="బ్యాంకులు దీని కోసం ఎప్పుడూ కాల్ చేయవు.">Banks never call asking for it.</div>
+</div>
+</div>
+<div class="csk-poster csk-fade-up">
+<div class="csk-poster-card">
+<div class="csk-tape"></div>
+<div class="csk-poster-icon" style="background:var(--csk-success)">💳</div>
+<div class="csk-poster-headline" data-en="Receiving Money Needs No PIN" data-te="డబ్బు తీసుకోవడానికి PIN అవసరం లేదు">Receiving Money Needs No PIN</div>
+<div class="csk-poster-te" data-en="If asked for PIN, you are sending." data-te="PIN అడిగితే, మీరు పంపుతున్నారు.">If asked for PIN, you are sending.</div>
+</div>
+</div>
+<div class="csk-poster csk-fade-up">
+<div class="csk-poster-card">
+<div class="csk-tape"></div>
+<div class="csk-poster-icon" style="background:var(--csk-warning)">💼</div>
+<div class="csk-poster-headline" data-en="Real Jobs Pay You First" data-te="నిజమైన ఉద్యోగాలు మీకే చెల్లిస్తాయి">Real Jobs Pay You First</div>
+<div class="csk-poster-te" data-en="Never pay a fee to 'get' a job." data-te="ఉద్యోగం కోసం ఫీజు చెల్లించకండి.">Never pay a fee to "get" a job.</div>
+</div>
+</div>
+<div class="csk-poster csk-fade-up">
+<div class="csk-poster-card">
+<div class="csk-tape"></div>
+<div class="csk-poster-icon" style="background:var(--csk-info)">🆘</div>
+<div class="csk-poster-headline" data-en="Call 1930 Within the Hour" data-te="ఒక గంటలో 1930కి కాల్ చేయండి">Call 1930 Within the Hour</div>
+<div class="csk-poster-te" data-en="The fastest path to recovering your money." data-te="డబ్బు తిరిగి పొందడానికి వేగవంతమైన మార్గం.">The fastest path to recovering your money.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<span class="eyebrow" data-en="THE TEAM" data-te="టీమ్">THE TEAM</span>
+<h2 data-en="Built By Students, For Our Community" data-te="మా సంఘం కోసం విద్యార్థులు రూపొందించారు">Built By Students, For Our Community</h2>
+<div class="two-col">
+<div class="tip-list csk-fade-up">
+<p class="list-label" data-en="Research & Content" data-te="పరిశోధన & కంటెంట్">Research & Content</p>
+<p data-en="Studied real cyber fraud cases, cybersecurity topics, and survey data to build accurate, trustworthy awareness content." data-te="ఖచ్చితమైన, విశ్వసనీయ అవగాహన కంటెంట్ నిర్మించడానికి నిజమైన సైబర్ మోసం కేసులు, సైబర్ సెక్యూరిటీ టాపిక్స్, సర్వే డేటాను అధ్యయనం చేశారు.">Studied real cyber fraud cases, cybersecurity topics, and survey data to build accurate, trustworthy awareness content.</p>
+</div>
+<div class="tip-list csk-fade-up" style="border:2px solid var(--csk-saffron)">
+<p class="list-label" data-en="Design & Media ✨ (this page)" data-te="డిజైన్ & మీడియా ✨ (ఈ పేజీ)">Design & Media ✨ (this page)</p>
+<p data-en="Designed the posters, graphics, and visuals on this page, plus the About, Contact, and Awareness Articles pages — making complex safety information easy to understand at a glance." data-te="ఈ పేజీలో పోస్టర్లు, గ్రాఫిక్స్, విజువల్స్‌తో పాటు About, Contact, Awareness Articles పేజీలను రూపొందించారు.">Designed the posters, graphics, and visuals on this page, plus the About, Contact, and Awareness Articles pages — making complex safety information easy to understand at a glance.</p>
+</div>
+<div class="tip-list csk-fade-up">
+<p class="list-label" data-en="Web Development" data-te="వెబ్ డెవలప్‌మెంట్">Web Development</p>
+<p data-en="Built and styled the website — Home, navigation, and footer — so the portal works smoothly on any device." data-te="పోర్టల్ ఏ పరికరంలోనైనా సాఫీగా పనిచేసేలా వెబ్‌సైట్‌ను నిర్మించారు, స్టైల్ చేశారు.">Built and styled the website — Home, navigation, and footer — so the portal works smoothly on any device.</p>
+</div>
+<div class="tip-list csk-fade-up">
+<p class="list-label" data-en="Features & Testing" data-te="ఫీచర్స్ & టెస్టింగ్">Features & Testing</p>
+<p data-en="Developed the Quiz, Password Checker, and Scam Alert Checker, and tested the full site for accuracy and usability." data-te="క్విజ్, పాస్‌వర్డ్ చెకర్, స్కామ్ అలర్ట్ చెకర్‌లను రూపొందించారు మరియు మొత్తం సైట్‌ను పరీక్షించారు.">Developed the Quiz, Password Checker, and Scam Alert Checker, and tested the full site for accuracy and usability.</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<span class="eyebrow" data-en="HOW WE BUILT IT" data-te="మేము ఎలా నిర్మించాము">HOW WE BUILT IT</span>
+<h2 data-en="From Research to Launch" data-te="పరిశోధన నుండి ప్రారంభం వరకు">From Research to Launch</h2>
+<div class="csk-timeline">
+<div class="csk-tl-item csk-fade-up">
+<div class="csk-tl-num">1</div>
+<div class="csk-tl-content">
+<h4 data-en="Research" data-te="పరిశోధన">Research</h4>
+<p data-en="Studied real fraud cases and ran survey questions to find which scams worry local families most." data-te="నిజమైన మోసం కేసులను అధ్యయనం చేసి, స్థానిక కుటుంబాలను ఎక్కువగా బాధించే మోసాలను కనుగొనడానికి సర్వే నిర్వహించారు.">Studied real fraud cases and ran survey questions to find which scams worry local families most.</p>
+</div>
+</div>
+<div class="csk-tl-item csk-fade-up">
+<div class="csk-tl-num">2</div>
+<div class="csk-tl-content">
+<h4 data-en="Media & Design" data-te="మీడియా & డిజైన్">Media & Design</h4>
+<p data-en="Turned research into posters, graphics, and visuals that explain danger signs at a glance." data-te="పరిశోధనను పోస్టర్లు, గ్రాఫిక్స్, విజువల్స్‌గా మార్చారు.">Turned research into posters, graphics, and visuals that explain danger signs at a glance.</p>
+</div>
+</div>
+<div class="csk-tl-item csk-fade-up">
+<div class="csk-tl-num">3</div>
+<div class="csk-tl-content">
+<h4 data-en="Development" data-te="డెవలప్‌మెంట్">Development</h4>
+<p data-en="Built the site structure and styled it to work cleanly on both mobile and desktop." data-te="సైట్ నిర్మాణాన్ని నిర్మించి మొబైల్ మరియు డెస్క్‌టాప్‌లో సాఫీగా పనిచేసేలా స్టైల్ చేశారు.">Built the site structure and styled it to work cleanly on both mobile and desktop.</p>
+</div>
+</div>
+<div class="csk-tl-item csk-fade-up">
+<div class="csk-tl-num">4</div>
+<div class="csk-tl-content">
+<h4 data-en="Features & Testing" data-te="ఫీచర్స్ & టెస్టింగ్">Features & Testing</h4>
+<p data-en="Added the Quiz, Password Checker, and Scam Alert Checker, then tested everything end-to-end." data-te="క్విజ్, పాస్‌వర్డ్ చెకర్, స్కామ్ అలర్ట్ చెకర్‌ను చేర్చి, ప్రతిదాన్ని పరీక్షించారు.">Added the Quiz, Password Checker, and Scam Alert Checker, then tested everything end-to-end.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="helpline-banner">
+<p data-en="🆘 Already a victim? Call <strong>1930</strong> right now or report at <a href='https://cybercrime.gov.in' target='_blank'>cybercrime.gov.in</a> — free, 24×7." data-te="🆘 ఇప్పటికే బాధితులయ్యారా? ఇప్పుడే <strong>1930</strong> కి కాల్ చేయండి లేదా <a href='https://cybercrime.gov.in' target='_blank'>cybercrime.gov.in</a> లో నివేదించండి — ఉచితం, 24×7.">
+🆘 Already a victim? Call <strong>1930</strong> right now or report at <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a> — free, 24×7.
+</p>
+</div>
+
+</main>
+
+<footer class="site-footer">
+<div class="footer-grid">
+<div class="footer-about">
+<div class="footer-brand"><span>🛡️</span> CyberSafe Kadapa</div>
+<p data-en="A Digital Safety Awareness Portal developed as a Community Service Project to help rural parents and students of Kadapa District recognize and avoid online fraud." data-te="కడప జిల్లా గ్రామీణ తల్లిదండ్రులు మరియు విద్యార్థులు ఆన్‌లైన్ మోసాన్ని గుర్తించి నివారించడంలో సహాయపడటానికి అభివృద్ధి చేయబడిన పోర్టల్.">A Digital Safety Awareness Portal developed as a Community Service Project to help rural parents and students of Kadapa District recognize and avoid online fraud.</p>
+</div>
+<div class="footer-col">
+<h4 data-en="Project" data-te="ప్రాజెక్ట్">Project</h4>
+<p>KSRM College of Engineering</p>
+<p data-en="Community Service Project" data-te="కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్">Community Service Project</p>
+<p data-en="Kadapa District, Andhra Pradesh" data-te="కడప జిల్లా, ఆంధ్రప్రదేశ్">Kadapa District, Andhra Pradesh</p>
+</div>
+<div class="footer-col">
+<h4 data-en="Quick Links" data-te="త్వరిత లింకులు">Quick Links</h4>
+<a href="index.html" data-en="Home" data-te="హోమ్">Home</a>
+<a href="awareness.html" data-en="Common Scams" data-te="సాధారణ మోసాలు">Common Scams</a>
+<a href="articles.html" data-en="Articles" data-te="ఆర్టికల్స్">Articles</a>
+<a href="contact.html" data-en="Contact" data-te="సంప్రదించండి">Contact</a>
+</div>
+<div class="footer-col">
+<h4 data-en="Emergency Helpline" data-te="అత్యవసర హెల్ప్‌లైన్">Emergency Helpline</h4>
+<p><strong>📞 1930</strong></p>
+<p data-en="National Cyber Crime Helpline" data-te="జాతీయ సైబర్ క్రైమ్ హెల్ప్‌లైన్">National Cyber Crime Helpline</p>
+<a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p data-en="© 2024 CyberSafe Kadapa · Community Service Project · KSRM College of Engineering" data-te="© 2024 సైబర్‌సేఫ్ కడప · కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్ · KSRM కళాశాల">© 2024 CyberSafe Kadapa · Community Service Project · KSRM College of Engineering</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Scroll-reveal
+  (function(){
+    var items = document.querySelectorAll('.csk-fade-up');
+    if('IntersectionObserver' in window){
+      var obs = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); }
+        });
+      }, {threshold:0.15});
+      items.forEach(function(i){ obs.observe(i); });
+    } else {
+      items.forEach(function(i){ i.classList.add('in'); });
+    }
+  })();
+
+  // Animated counters
+  (function(){
+    var counters = document.querySelectorAll('.csk-stat-num');
+    var animated = false;
+    function run(){
+      if(animated) return;
+      animated = true;
+      counters.forEach(function(el){
+        var target = parseInt(el.getAttribute('data-target'), 10);
+        var current = 0;
+        var step = Math.max(1, Math.round(target/40));
+        var t = setInterval(function(){
+          current += step;
+          if(current >= target){ current = target; clearInterval(t); }
+          el.textContent = current;
+        }, 30);
+      });
+    }
+    if('IntersectionObserver' in window && counters.length){
+      var obs2 = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){ if(e.isIntersecting) run(); });
+      }, {threshold:0.3});
+      obs2.observe(counters[0]);
+    } else { run(); }
+  })();
+</script>
+</body>
+</html>
